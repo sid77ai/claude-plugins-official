@@ -2941,7 +2941,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/postmanlabs/postman-plugin.git",
-        "sha": "d1f1cb9d0fba1c7442469fa68e14846ec966daf0"
+        "sha": "1a8c4a58fae12161d9a1ddc55f0f4ffdc7abc2ff"
       },
       "homepage": "https://github.com/postmanlabs/postman-plugin"
     },
