@@ -328,7 +328,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/atlassian-labs/twg-plugins.git",
-        "sha": "b3336ef63d45e2636ff411a922ed602244e0f3db"
+        "sha": "d38dea1a7efde905d84b9380451ca731e7376582"
       },
       "homepage": "https://developer.atlassian.com/cloud/twg-cli/"
     },
