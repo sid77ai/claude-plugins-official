@@ -2880,7 +2880,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/planetscale/claude-plugin.git",
-        "sha": "95c80f9f391be9b1b6172bf82d4191e1ec11b637"
+        "sha": "0fc260d46007d8a2f2425f94733861f259abdd84"
       },
       "homepage": "https://planetscale.com/"
     },
