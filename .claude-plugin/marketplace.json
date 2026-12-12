@@ -600,7 +600,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/box/skills.git",
-        "sha": "84320fd8984b95cab430335cd341d8314c14bbcb"
+        "sha": "94470e21f285ba4334144284f4844218b34d3e60"
       },
       "skills": [
         "./skills/box",
