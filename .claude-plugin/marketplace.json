@@ -1114,7 +1114,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/spotify/confidence-ai-plugins.git",
-        "sha": "f416826fde819978ab90f1d7ae27513667aa5d0f"
+        "sha": "f110cb363cd17e97727640d00eba1c6dc57864a8"
       },
       "homepage": "https://confidence.spotify.com"
     },
