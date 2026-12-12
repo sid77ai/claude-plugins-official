@@ -2365,7 +2365,7 @@
         "url": "https://github.com/mercadopago/mercadopago-claude-marketplace.git",
         "path": "plugins/mercadopago",
         "ref": "main",
-        "sha": "755d33740af23351b4ca7043c51077ce67ebf4d1"
+        "sha": "0c98e911f366b0932ed266cb5e1cb3ec8da0b8da"
       },
       "homepage": "https://github.com/mercadopago/mercadopago-claude-marketplace/tree/main/plugins/mercadopago"
     },
