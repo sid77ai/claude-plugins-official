@@ -2461,7 +2461,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mlflow/skills.git",
-        "sha": "51a42ea2b07fadb45fb34c7cecf0c87edbe05686"
+        "sha": "e62d2b88750b9675c092fcc5cde0cfa8e19024d7"
       },
       "homepage": "https://mlflow.org/"
     },
