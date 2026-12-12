@@ -437,7 +437,7 @@
         "url": "https://github.com/aws/agent-toolkit-for-aws.git",
         "path": "plugins/aws-data-analytics",
         "ref": "main",
-        "sha": "0d6167ad2e6dfb858098c4162fe74d04c975532f"
+        "sha": "1d88ac4e73ecfa8a248f2b37becd0a1c40aa6c0d"
       },
       "homepage": "https://github.com/aws/agent-toolkit-for-aws"
     },
