@@ -647,7 +647,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/buildkite/skills.git",
-        "sha": "d29b846ecbb64817642fd3bd62c3cf53c703423e"
+        "sha": "6b4dd257484a89f44f253cceef6a469e650aa600"
       },
       "homepage": "https://buildkite.com"
     },
