@@ -261,7 +261,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/apollographql/skills.git",
-        "sha": "c288eb80629dd2309eed81f23d693f66a452d043"
+        "sha": "02e1fc572a830921a7109d34b566289d05117389"
       },
       "homepage": "https://www.apollographql.com"
     },
