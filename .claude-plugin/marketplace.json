@@ -2506,7 +2506,7 @@
         "url": "https://github.com/mongodb/agent-skills.git",
         "path": "plugins/mongodb-atlas",
         "ref": "main",
-        "sha": "c370a63b27075008a92134686b24af3817edeb00"
+        "sha": "967cbea1a51e6b9387304e1e88ebf57151207c70"
       },
       "homepage": "https://www.mongodb.com/docs/mcp-server/get-started/"
     },
