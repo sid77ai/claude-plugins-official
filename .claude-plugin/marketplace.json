@@ -954,7 +954,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ClickHouse/agent-skills.git",
-        "sha": "356a8c1b9a7392adb389a132f5ad3fec38532a03"
+        "sha": "0f0d2a01c3043888aeadefe98ade9c710a611d9c"
       },
       "homepage": "https://clickhouse.com"
     },
