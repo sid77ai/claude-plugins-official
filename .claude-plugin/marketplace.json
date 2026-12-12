@@ -545,7 +545,7 @@
         "url": "https://github.com/Bigdata-com/bigdata-plugins-marketplace.git",
         "path": "plugins/bigdata-com",
         "ref": "main",
-        "sha": "43777fbdb9298ea8f5cbc001d18144e95346df93"
+        "sha": "41afe715dec6e524bc4986b0af392f90dc46cc2e"
       },
       "homepage": "https://docs.bigdata.com"
     },
