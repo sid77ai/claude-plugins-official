@@ -2672,7 +2672,7 @@
         "url": "https://github.com/oracle-samples/oracle-aidp-samples.git",
         "path": "ai/claude-code-plugins/oracle-ai-data-platform-workbench-databricks-migrator",
         "ref": "main",
-        "sha": "a7225cbdd935ad47ed9a17ee8f1533e324f42623"
+        "sha": "d8a81b08b1a0c5247ba7a91b19136acb077cc027"
       },
       "homepage": "https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html"
     },
