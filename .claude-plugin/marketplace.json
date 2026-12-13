@@ -3618,7 +3618,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/slackapi/slack-mcp-plugin.git",
-        "sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095"
+        "sha": "f5682e25e074e935bfd8c550b3a2f0df037c1137"
       },
       "homepage": "https://github.com/slackapi/slack-mcp-plugin/tree/main"
     },
