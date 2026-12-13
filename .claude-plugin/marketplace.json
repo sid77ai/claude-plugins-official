@@ -3205,7 +3205,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/resend/resend-skills.git",
-        "sha": "fd14937dba5a99de5dba902808f70fa575513cc5"
+        "sha": "5ac4f42e1b50a6f507c77195c36c1cbde0484725"
       },
       "homepage": "https://resend.com"
     },
